@@ -312,3 +312,6 @@ dist/
 # Reference documentation, never part of a Nodalis release
 /freemind.mm
 /examples/freemind-help.mm
+
+# Local research scratch
+.tmp/
